@@ -292,6 +292,7 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 
 - [Ratings Central](https://www.ratingscentral.com/) — Highly accurate global rating system used by clubs and leagues worldwide
 - [Stadium](https://stadiumcompete.com/) — Free tournament and league management platform with live results
+- [TT Data Lab](https://tt-data-lab.com/) — Table tennis player statistics, updated daily, with a Telegram bot for quick lookups
 
 ---
 
