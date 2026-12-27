@@ -21,6 +21,7 @@ Contributions welcome — open an issue or PR to suggest new links.
   - [Equipment Reviews](#equipment-reviews)
   - [Shopping — UK](#shopping--uk)
   - [Shopping — International](#shopping--international)
+  - [Brands (official stores)](#brands-official-stores)
 - [Community & News](#community--news)
   - [Forums & Communities](#forums--communities)
   - [News & Blogs](#news--blogs)
@@ -51,6 +52,10 @@ Contributions welcome — open an issue or PR to suggest new links.
 - [ITTF World](https://youtube.com/@ittfworld) — The international federation's official channel
 - [TableTennisDaily](https://youtube.com/@TableTennisDaily) — Equipment reviews with pros, challenges, and event coverage
 - [MLFM Table Tennis](https://youtube.com/@MLFMTableTennis) — Serves, tutorials, trick shots, and comedy
+- [Major League Table Tennis](https://www.youtube.com/@MajorLeagueTableTennis) — Official channel of the US professional team league, with free live streams of its matches
+- [Ultimate Table Tennis](https://www.youtube.com/@UltimateTableTennis) — Official channel of India's franchise-based professional league
+- [USA Table Tennis](https://www.youtube.com/@USATableTennis) — Official channel of the US governing body, with news, highlights, and event streams
+- [Table Tennis England](https://www.youtube.com/@tabletennisengland) — Official channel of the English governing body
 
 **Coaching & improvement**
 
@@ -108,15 +113,15 @@ Contributions welcome — open an issue or PR to suggest new links.
 
 ### Instagram
 
-- [@sunyingsha_official](https://www.instagram.com/sunyingsha_official/) — Sun Yingsha, World No. 1 and Olympic singles champion from China
-- [@timoboll](https://www.instagram.com/timoboll/) — Timo Boll, German legend and multiple-time European champion
+- [@sunyingsha_official](https://www.instagram.com/sunyingsha_official/) — Sun Yingsha, Chinese world champion and Paris 2024 Olympic singles silver medallist — unverified: small account with no evidence that she runs it, so it may be a fan page
+- [@timoboll](https://www.instagram.com/timoboll/) — Timo Boll, German multiple-time European champion who retired in 2025
 - [@moregardhtruls](https://www.instagram.com/moregardhtruls/) — Truls Möregårdh, Swedish Olympic silver medallist and Vice World Champion
 - [@dimaovtcharov](https://www.instagram.com/dimaovtcharov/) — Dimitrij Ovtcharov, German World Cup champion and Olympic medallist
 - [@manikabatra.15](https://www.instagram.com/manikabatra.15/) — Manika Batra, India's top-ranked player and three-time Olympian
-- [@mima_ito](https://www.instagram.com/mima_ito/) — Mima Ito, Japanese Olympic medallist and former World No. 1
+- [@mima_ito](https://www.instagram.com/mima_ito/) — Mima Ito, Japanese Tokyo 2020 mixed doubles champion who has been ranked as high as World No. 2
 - [@hugocalderano](https://www.instagram.com/hugocalderano/) — Hugo Calderano, Brazil's top-ranked player and the sport's leading South American star
-- [@felix.lebrun](https://www.instagram.com/felix.lebrun/) — Félix Lebrun, rising French star and national champion
-- [@wangchuqin_official](https://www.instagram.com/wangchuqin_official/) — Wang Chuqin, World No. 1 from China — unverified: Instagram is blocked in mainland China, so this may be a fan-run account rather than his own
+- [@felix.lebrun](https://www.instagram.com/felix.lebrun/) — Félix Lebrun, French 2026 European singles champion and the first French player to win a Grand Smash singles title
+- [@wangchuqin_official](https://www.instagram.com/wangchuqin_official/) — Fan club account for China's Wang Chuqin; its display name describes it as a fan club, so it is not his own account
 
 ### YouTube
 
@@ -198,6 +203,15 @@ Contributions welcome — open an issue or PR to suggest new links.
 - [Table Tennis England](https://www.tabletennisengland.co.uk/) — National governing body; leagues, rankings, and club finder
 - [ETTU](https://www.ettu.org/) — European Table Tennis Union
 - [USA Table Tennis](https://www.usatt.org/) — US national governing body
+- [Table Tennis Scotland](https://tabletennisscotland.co.uk/) — Scottish governing body; places to play, competition calendar, and rankings
+- [Table Tennis Wales](https://tabletennis.wales/) — Welsh governing body; club finder, rankings, and events calendar
+- [Table Tennis Ireland](https://tabletennisireland.ie/) — Irish governing body; club finder, tournaments, and coaching courses
+
+**Para, health & inclusion**
+
+- [British Para Table Tennis](https://www.britishparatabletennis.com/) — Governing body for para table tennis in Britain, including the national performance squad
+- [PingPongParkinson](https://www.pingpongparkinson.org/) — Non-profit network of ping pong chapters for people with Parkinson's, with a chapter finder and an annual world championship
+- [ITTF Foundation](https://www.ittffoundation.org/) — ITTF charity behind World Table Tennis Day and the World Parkinson's and Alzheimer's Table Tennis Championships
 
 ## Play
 
@@ -205,7 +219,7 @@ Contributions welcome — open an issue or PR to suggest new links.
 
 - [Fusion TTC](https://fusionttc.co.uk/) — One of the largest clubs in London and the South East, with its own dedicated full-time venue in South Bermondsey; founded 1989
 - [Morpeth TTC](http://www.morpethttc.co.uk/) — Major East London club at Morpeth School, Bethnal Green, with around 16 tables; many of the UK's top juniors and seniors train here
-- [eBaTT (Eli Baraty)](https://ebatt.co.uk/) — Coaching academy and club in North-West London
+- [eBaTT (Eli Baraty)](https://ebatt.co.uk/) — Coaching academy and club based in Barnet, North London, since a 2026 fire destroyed its previous centre near Staples Corner
 - [Urban TTC](https://www.urbantabletennis.com/) — London club that also runs international training camps and TT holidays
 - [Ellenborough TTC](https://www.ellenboroughttc.com/) — Long-established Enfield club competing in the British League
 - [Moberly TTC](https://www.moberlyttc.com/) — Friendly West London club with courts in Hammersmith, Paddington, and Kilburn
@@ -220,13 +234,14 @@ Also notable: London Academy (Table Tennis England's London Pathway Development 
 - [Kingfisher TTC](https://kingfishertabletennisclub.com/) — Reading (Woodley); purpose-built full-time facility that has produced 18 senior international players
 - [Draycott & Long Eaton TTC](https://www.dlettc.co.uk/) — Derbyshire; East Midlands Pathway Centre and a Senior British League powerhouse
 - [BATTS Harlow](https://www.battsharlow.com/) — Essex; full-time table tennis centre
+- [Brighton Table Tennis Club](https://brightontabletennisclub.com/) — Brighton; community club with venues in Kemptown and Moulsecoomb, recognised as a Club of Sanctuary for its work with refugees
 - [HRC](http://hertsttl.org.uk/Clubz.asp?Club=HRC) — Herts Table Tennis League club page
 
 Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham), Halton (Widnes), Plymouth TTC, Swerve (Middlesbrough), and in Scotland, Drumchapel Glasgow and North Ayrshire — see [Expert Table Tennis's best clubs list](https://www.experttabletennis.com/best-table-tennis-clubs/) and the [UK club directory](https://www.allabouttabletennis.com/table-tennis-uk.html).
 
 ### Social Ping Pong Venues
 
-- [Bounce](https://www.bouncepingpong.com/) — London's flagship ping pong bars in Farringdon and Old Street; the Farringdon venue sits on the site where ping pong was patented in 1901, with 17 tables including a London 2012 Olympic table
+- [Bounce](https://www.bouncepingpong.com/) — Ping pong bar at Battersea Power Station with classic tables and the tech-enabled Ping Pong X; the former Farringdon and Old Street venues have closed
 - [The Bat and Ball](https://www.thebatandball.com/) — Championship-size tables plus food, DJs, and karaoke at Westfield Stratford and Covent Garden
 - [Players Social](https://www.players-social.com/games) — Games-and-food social venue
 - [Roxy Ball Room / Roxy Lanes](https://roxyleisure.co.uk/activity/ping-pong/) — Nationwide games-bar chain with full-size tables across London, Manchester, Leeds, Sheffield, and more
@@ -236,6 +251,7 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 - [Table Tennis England — Table Finder](https://www.tabletennisengland.co.uk/table-finder/#) — Free outdoor tables across England
 - [TT Leagues](https://british.ttleagues.com/) — Official Table Tennis England platform for leagues, clubs, and fixtures
 - [AllAboutTableTennis — UK Club Search](https://www.allabouttabletennis.com/table-tennis-uk.html) — Directory of clubs across England, Scotland, Wales, and Ireland
+- [PingPongMap](https://pingpongmap.net/) — User-contributed worldwide map of public table tennis tables, started in Berlin
 - **TT venues in London** — [Google Maps list](https://maps.app.goo.gl/aDzZLfKiQ43TPQqXA?g_st=i)
 
 ### Training & Summer Camps
@@ -249,7 +265,7 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 
 **Europe**
 
-- [B75 International Table Tennis Camp](https://www.facebook.com/InternationalTrainingcampDenmark/) — Legendary Danish summer camp in Hirtshals, an ITTF Hotspot Centre mixing top European and Chinese coaches; runs every July
+- [B75 International Table Tennis Camp](https://www.facebook.com/InternationalTrainingcampDenmark/) — Legendary Danish summer camp run by Hirtshals-based club B75 and held in Aabybro in 2026, an ITTF Hotspot Centre mixing top European and Chinese coaches; runs every July
 - [TT Camps Hungary](https://www.ttcampshungary.com/) — Year-round academy in Eger plus summer camps at SPINCITY Budapest, led by coaches with Olympic experience
 - [Ping Center — GV Hennebont](https://pingcenter-gvhtt.com/) — Training holidays in Brittany, France, run by one of Europe's renowned clubs
 - [Borussia Düsseldorf](https://www.borussia-duesseldorf.com/en/) — Courses and camps at Germany's most famous club, home of the andro table tennis school
@@ -258,11 +274,11 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 
 **North America**
 
-- [Table Tennis America](https://www.ttamerica.org/summer-camp) — Fremont, CA; junior summer camps plus an [International Elite Camp](https://www.ttamerica.org/international-elite-camp) for advanced players worldwide
+- [Table Tennis America](https://www.ttamerica.org/summer-camp) — Fremont, CA; summer camps for ages 5 and up, from beginner to advanced level
 - [Paddle Palace Club — Camps](https://paddlepalaceclub.com/camps/) — Portland, OR; youth and adult camps at the historic Paddle Palace club
 - [Kou Lei TTC](https://www.kouleittc.com/) — Bay Area academy with beginner-to-advanced training camps
 - [NJTTC Summer Camp](https://www.njttc.org/summercamp.html) — New Jersey camps with former Chinese provincial team coaches
-- [Maryland Table Tennis Center](https://mdttc.com/table-tennis-camps/) — One of the longest-running US camp programmes (spring, summer, and winter camps since 1992)
+- [Maryland Table Tennis Center](https://www.mdttc.com/table-tennis-camps/) — One of the longest-running US camp programmes (spring, summer, and winter camps since 1992)
 
 **Worldwide directories**
 
@@ -274,15 +290,17 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 
 ### North America
 
-- [SPIN](https://wearespin.com/) — Ping pong social club chain co-founded by Susan Sarandon; locations in New York, Boston, Chicago, Philadelphia, San Francisco, Seattle, Washington DC, and Toronto
-- [PingPod](https://pingpod.com/) — Reservable, self-service 24/7 ping pong pods across New York City, New Jersey, Philadelphia, Boston, Miami, and Jackson, WY
+- [SPIN](https://wearespin.com/) — Ping pong social club chain co-founded by Susan Sarandon; locations in New York, Boston, Chicago, Philadelphia, San Francisco, Seattle, and Toronto
+- [PingPod](https://pingpod.com/) — Reservable, self-service 24/7 ping pong pods across New York City, New Jersey, Boston, Miami, Chicago, and Jackson Hole, WY
 - [AceBounce](https://www.acebounce.com/) — Chicago's home for competitive socialising; 15 professional tables plus food and drinks
+- [Comet Ping Pong](https://www.cometpingpong.com/) — Washington, DC pizza restaurant and live music venue open since 2006, with free ping pong; walk-in only
 
 ### Europe
 
-- [Gossima Ping Pong Bar](https://www.instagram.com/gossimapingpongbar/) — Paris's first ping pong bar, founded by former world champion Jean-Philippe Gatien
-- [Ding Dong Ping Pong Club](https://dingdongpingpong.club/) — Berlin table tennis club with app-based table booking, ball robots, and multiple Prenzlauer Berg locations
+- [Gossima Ping Pong Bar](https://www.instagram.com/gossimapingpongbar/) — Paris's first ping pong bar, co-founded by former world champion Jean-Philippe Gatien
+- [Ding Dong Ping Pong Club](https://dingdongpingpong.club/) — Berlin table tennis club with app-based table booking, ball robots, and a location in Prenzlauer Berg plus one in Essen
 - [Pong — House of Ping](https://pongbar.nl/eng/) — Cosy Amsterdam ping pong bar that also has darts, karaoke, and board games
+- [De Ping Pong Club](https://depingpongclub.nl/) — Utrecht warehouse bar with ping pong tables, a terrace, pub quizzes, and round-the-table tournaments
 
 ### Asia
 
@@ -292,6 +310,7 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 
 - [Ratings Central](https://www.ratingscentral.com/) — Highly accurate global rating system used by clubs and leagues worldwide
 - [Stadium](https://stadiumcompete.com/) — Free tournament and league management platform with live results
+- [TT365](https://www.tabletennis365.com/) — UK-built software for running table tennis leagues, tournaments, rankings, and club websites
 
 ---
 
