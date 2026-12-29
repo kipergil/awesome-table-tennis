@@ -308,9 +308,18 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 
 ## Tools
 
+- [HRC League Calendar](https://hrc-league.vercel.app) — Season fixtures for a club league, filterable by team and player, with calendar export
+- [Masa Tenisi Türkiye](https://masatenisi-turkiye.vercel.app) — Searchable guide to table tennis clubs, halls, courses, and coaches across Turkey, by province and district
 - [Ratings Central](https://www.ratingscentral.com/) — Highly accurate global rating system used by clubs and leagues worldwide
+- [SnapScoreCard](https://snapscorecard.xyz) — Reads a photo of a table tennis, padel, or pickleball scorecard with AI and exports it as PDF, Word, CSV, or a social media-ready image
 - [Stadium](https://stadiumcompete.com/) — Free tournament and league management platform with live results
+- [Summer League Match Calendar](https://hrc-summer-schedule.vercel.app) — A club's summer league fixtures, filterable by player name
+- [Table Tennis Camps](https://tabletenniscamps.com) — Weekly, worldwide feed of table tennis camps and clinics with list, calendar, and map views, refreshed every Friday
+- [Tournament Desk](https://tt-tournament-manager.vercel.app) — Runs an entire tournament in the browser: draws, check-in, scoring, knockouts, and prize printing, no server required
+- [TT Bench](https://table-tennis-bench.vercel.app) — Searchable, filterable comparison of rubbers, blades, bats, tables, balls, and robots
 - [TT Data Lab](https://tt-data-lab.com/) — Table tennis player statistics, updated daily, with a Telegram bot for quick lookups
+- [TT Scoreboard](https://table-tennis-scoreboard-zeta.vercel.app) — Mobile-first digital umpire scoreboard with scoring, service order, timers, and match history; works fully offline
+- [TT Umpire Study](https://table-tennis-umpire-study.vercel.app) — Flashcards and exam-style practice on the ITTF Laws of Table Tennis, plus a doubles serving-order trainer
 - [TT365](https://www.tabletennis365.com/) — UK-built software for running table tennis leagues, tournaments, rankings, and club websites
 
 ---
