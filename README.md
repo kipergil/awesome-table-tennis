@@ -56,6 +56,9 @@ Contributions welcome — open an issue or PR to suggest new links.
 - [Ultimate Table Tennis](https://www.youtube.com/@UltimateTableTennis) — Official channel of India's franchise-based professional league
 - [USA Table Tennis](https://www.youtube.com/@USATableTennis) — Official channel of the US governing body, with news, highlights, and event streams
 - [Table Tennis England](https://www.youtube.com/@tabletennisengland) — Official channel of the English governing body
+- [ETTU Official](https://www.youtube.com/@ettutvofficial) — Official channel of the European Table Tennis Union, with live streams and highlights from its competitions
+- [France Tennis de Table](https://www.youtube.com/@francetennisdetable) — Official channel of the French federation, in French, with live streams and highlights
+- [Deutscher Tischtennis-Bund](https://www.youtube.com/@tischtennisbund) — Official channel of the German federation, in German
 
 **Coaching & improvement**
 
@@ -121,6 +124,8 @@ Contributions welcome — open an issue or PR to suggest new links.
 - [@mima_ito](https://www.instagram.com/mima_ito/) — Mima Ito, Japanese Tokyo 2020 mixed doubles champion who has been ranked as high as World No. 2
 - [@hugocalderano](https://www.instagram.com/hugocalderano/) — Hugo Calderano, Brazil's top-ranked player and the sport's leading South American star
 - [@felix.lebrun](https://www.instagram.com/felix.lebrun/) — Félix Lebrun, French 2026 European singles champion and the first French player to win a Grand Smash singles title
+- [@fanzhendong9248](https://www.instagram.com/fanzhendong9248/) — Fan Zhendong, Chinese Paris 2024 Olympic singles champion who now plays in the German Bundesliga
+- [@antonkallberg](https://www.instagram.com/antonkallberg/) — Anton Källberg, Swedish Paris 2024 Olympic team silver medallist
 - [@wangchuqin_official](https://www.instagram.com/wangchuqin_official/) — Fan club account for China's Wang Chuqin; its display name describes it as a fan club, so it is not his own account
 
 ### YouTube
@@ -171,6 +176,7 @@ Contributions welcome — open an issue or PR to suggest new links.
 - [TableTennis11 (TT11)](https://www.tabletennis11.com/) — Huge Estonia-based store, popular across Europe; often the cheapest for bulk orders
 - [Megaspin](https://www.megaspin.net/) — Long-established US store
 - [Paddle Palace](https://www.paddlepalace.com/) — Major US retailer and distributor
+- [CONTRA](https://www.contra.de/en/) — German table tennis shop supplying players and clubs since 1980, with an English version of its site
 
 ### Brands (official stores)
 
@@ -179,6 +185,9 @@ Contributions welcome — open an issue or PR to suggest new links.
 - [JOOLA](https://joola.com/)
 - [Donic](https://www.donic.com/)
 - [Tibhar](https://tibhar.info/en/)
+- [andro](https://www.andro.de/en) — Maker of rubbers, blades, footwear, and apparel, with a pro team that includes Simon Gauzy
+- [Nittaku](https://www.nittaku.com/) — Japanese maker founded in 1920 and known for its 3-star competition balls; site in Japanese
+- [VICTAS](https://www.victas.com/) — Japanese maker of rubbers, blades, balls, shoes, and apparel
 
 ## Community & News
 
@@ -206,6 +215,10 @@ Contributions welcome — open an issue or PR to suggest new links.
 - [Table Tennis Scotland](https://tabletennisscotland.co.uk/) — Scottish governing body; places to play, competition calendar, and rankings
 - [Table Tennis Wales](https://tabletennis.wales/) — Welsh governing body; club finder, rankings, and events calendar
 - [Table Tennis Ireland](https://tabletennisireland.ie/) — Irish governing body; club finder, tournaments, and coaching courses
+- [Table Tennis Australia](https://www.tabletennis.org.au/) — Australian governing body; club finder, events calendar, and coaching courses
+- [Table Tennis New Zealand](https://tabletennis.org.nz/) — New Zealand governing body; places to play and coaching and umpiring resources
+- [Deutscher Tischtennis-Bund](https://www.tischtennis.de/) — German federation, in German; national teams, leagues, and a club search by postcode
+- [Fédération Française de Tennis de Table](https://www.fftt.com/) — French federation, in French; finders for clubs, tournaments, and tables
 
 **Para, health & inclusion**
 
@@ -243,7 +256,6 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 
 - [Bounce](https://www.bouncepingpong.com/) — Ping pong bar at Battersea Power Station with classic tables and the tech-enabled Ping Pong X; the former Farringdon and Old Street venues have closed
 - [The Bat and Ball](https://www.thebatandball.com/) — Championship-size tables plus food, DJs, and karaoke at Westfield Stratford and Covent Garden
-- [Players Social](https://www.players-social.com/games) — Games-and-food social venue
 - [Roxy Ball Room / Roxy Lanes](https://roxyleisure.co.uk/activity/ping-pong/) — Nationwide games-bar chain with full-size tables across London, Manchester, Leeds, Sheffield, and more
 
 ### Find a Club or Table
@@ -308,7 +320,7 @@ Other elite UK clubs worth knowing: Nottingham Sycamore, Woodfield (Birmingham),
 
 ## Tools
 
-- [Masa Tenisi Türkiye](https://masatenisi-turkiye.vercel.app) — Searchable guide to table tennis clubs, halls, courses, and coaches across Turkey, by province and district
+- [Masa Tenisi Rehberi](https://www.masatenisirehberi.xyz/) — Searchable guide to table tennis clubs, halls, courses, and coaches across Turkey, by province and district
 - [Ratings Central](https://www.ratingscentral.com/) — Highly accurate global rating system used by clubs and leagues worldwide
 - [SnapScoreCard](https://snapscorecard.xyz) — Reads a photo of a table tennis, padel, or pickleball scorecard with AI and exports it as PDF, Word, CSV, or a social media-ready image
 - [Stadium](https://stadiumcompete.com/) — Free tournament and league management platform with live results
